@@ -1,0 +1,1 @@
+<h1>Inventory Dashboard</h1><form method='post' action='/add'><input name='name'><input name='category'><input name='quantity'><input name='price'><button>Add</button></form><ul>{% for p in products %}<li>{{ p.name }} - {{ p.category }}</li>{% endfor %}</ul>
